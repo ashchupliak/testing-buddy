@@ -5,7 +5,7 @@ AI-powered E2E testing plugin for [Claude Code](https://docs.anthropic.com/en/do
 ## Install
 
 ```bash
-claude plugin add --from github.com/AShchupliakWorworker/testing-buddy
+claude plugin add --from github.com/ashchupliak/testing-buddy
 ```
 
 ## Skills (auto-triggered)
