@@ -1,0 +1,7 @@
+{
+  "name": "testing-buddy",
+  "description": "AI-powered E2E testing for web apps and APIs. Browser testing with Playwright, API testing with curl. Your AI QA engineer.",
+  "version": "1.0.0",
+  "author": "Andrii Shchupliak",
+  "license": "MIT"
+}
